@@ -7,6 +7,15 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="background_play.css"/>
+  <script>
+    // This page was laid out in a browser zoomed out to about 30% (a 6400x3150 screen).
+    // Zoom it the same way on any screen, so the boxes don't cover the Play button.
+    function fitPage() {
+      document.documentElement.style.zoom = Math.min(innerWidth / 6400, innerHeight / 3150);
+    }
+    fitPage();
+    addEventListener('resize', fitPage);
+  </script>
 </head>
 <body id="background-start">
   <div id="play">
